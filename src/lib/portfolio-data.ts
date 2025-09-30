@@ -6,7 +6,7 @@ export const heroData = {
   title: 'Desarrollador Frontend',
   subtitle: 'Creando Experiencias Web Intuitivas y de Alto Rendimiento',
   introduction:
-    'Apasionado por transformar ideas en aplicaciones web funcionales y atractivas. Me especializo en el ecosistema de JavaScript y React, construyendo interfaces de usuario modernas, responsivas y optimizadas para una experiencia de usuario excepcional.',
+    'Hola, soy Nahuel G. Arevalo, un desarrollador Frontend apasionado con base en Santa Fe, Argentina. Me especializo en la creación de interfaces de usuario atractivas e intuitivas y en la construcción de componentes reutilizables y eficientes. Mi objetivo es transformar ideas en experiencias digitales fluidas y funcionales.',
   cta1: 'Ver mis proyectos',
   cta2: 'Contactarme',
 };
@@ -54,7 +54,7 @@ export const projectsData = {
       ],
       technologies: ['React', 'JavaScript', 'HTML5', 'CSS'],
       demoUrl: '#',
-      githubUrl: '#',
+      githubUrl: 'https://github.com/Heereh/Taski',
       image: PlaceHolderImages.find((img) => img.id === 'project-taski') as ImagePlaceholder,
     },
     {
@@ -101,7 +101,7 @@ export const skillsData = {
 export const contactData = {
   title: 'Construyamos Algo Juntos',
   body: 'Actualmente estoy en búsqueda de mi primera oportunidad como Desarrollador Frontend. Si mi perfil y mis proyectos te han resultado interesantes, o si tienes alguna pregunta, no dudes en contactarme. ¡Estoy listo para aportar valor y seguir creciendo profesionalmente!',
-  email: 'tuemail@ejemplo.com',
+  email: 'nahuel.arevalo@hotmail.com.ar',
   linkedin: 'https://www.linkedin.com/in/heereh',
   github: 'https://github.com/Heereh',
   cta: '¡Envíame un mensaje!',

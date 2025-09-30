@@ -6,6 +6,7 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Code2 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { heroData } from '@/lib/portfolio-data';
+import { ThemeToggle } from '../theme-toggle';
 
 const navLinks = [
   { href: '#about', label: 'Sobre Mí' },
@@ -49,6 +50,7 @@ export function Header() {
               <a href={link.href}>{link.label}</a>
             </Button>
           ))}
+          <ThemeToggle />
           <Button asChild>
             <a href="#contact">{heroData.cta2}</a>
           </Button>
@@ -73,6 +75,10 @@ export function Header() {
                     <a href={link.href} onClick={closeSheet}>{link.label}</a>
                   </Button>
                 ))}
+                 <div className="flex items-center justify-between">
+                  <span>Cambiar tema</span>
+                  <ThemeToggle />
+                </div>
                 <Button asChild>
                   <a href="#contact" onClick={closeSheet}>{heroData.cta2}</a>
                 </Button>
